@@ -1,0 +1,227 @@
+*{ 
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+ }
+ 
+ body{
+	font-family: Arial, sans-serif;
+	background: whitesmoke;
+ }
+ 
+ /* Navbar */
+ header{
+	background: darkgreen;
+	padding: 20px 7%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+ }
+ 
+ .logo{
+	color: yellow;
+	font-size: 24px;
+	font-weight: bold;
+ }
+ 
+ nav a{
+	color: white;
+	text-decoration: none;
+	margin-left: 25px;
+	font-weight: bold;
+ }
+ 
+ nav a:hover{
+	color: yellow;
+ }
+ 
+ .footer-wisata{
+	 background-color: #2b2118;
+	 color: #fff7ed;
+	 border-top: 3px solid darkorange;
+	 text-align: center;
+	 padding: 20px 16px;
+	 margin-top: 40px;
+	 font-size: 14px;
+ }
+ 
+ .footer-wisata p{
+	 margin: 0;
+ }
+ 
+ /* Home */
+ .hero{
+	 width: 100%;
+	min-height: auto;
+	background: linear-gradient(
+	    rgba (0,0,0,0.45),
+		rgba (0,0,0,0.45)
+	) url("gambar/gambar4.JPG");
+	
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	display: flex;
+	align-items: column;
+	justify-content: flex-start;
+	text-align: center;
+	color: white;
+	padding: 10px;
+ }
+ 
+ .hero-content h1{
+	font-size: 40px;
+	margin-top: 10px;
+	margin-bottom: 15px;
+	color: black;
+ }
+ 
+ .hero-content p{
+	 font-size: 18px;
+	 margin-bottom: 30px;
+	 color: black;
+ }
+ 
+ .tombol{
+	 display: inline-block;
+	 background: orange;
+	 color: whitte;
+	 padding: 14px 25px;
+	 text-decoration: none;
+	 border-radius: 6px;
+ }
+ 
+ .tombol:hover{
+	 background: darkorange;
+ }
+ 
+ /* Wisata*/
+ .daftar-wisata{
+	 max-width: 1100px;
+	 margin:40px auto;
+	 padding: 0 20px;
+ }
+ 
+ .judul-halaman{
+	 text-align: center;
+	 margin-bottom: 40px;
+ }
+
+.judul-halaman h1{
+	 color: #8b1e1e;
+	 font-size: 32px;
+	 margin-bottom: 10px;	
+}
+.judul-halaman p{
+	 color: green;
+	 font-size: 16px;
+}
+/* SUSUNAN KARTU */
+.container-wisata {
+     display: grid;
+     grid-template-columns: 1fr;
+     gap: 30px;
+}
+/* KARTU WISATA */
+.card-wisata {
+     background-color: white;
+     border-radius: 12px;
+     overflow: hidden;
+     box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+     transition: 0.3s;
+	 display: flex;
+	 align-items: flex-start;
+	 gap: 24px;
+	 padding: 20px;
+	 
+}
+.card-wisata:hover {
+     transform: translateY(-6px);
+}
+/* GAMBAR KARTU */
+.card-wisata img {
+     width: 200px; 
+     height: 230px;
+     object-fit: cover;
+	 border-radius: 8px;
+	 flex-shrink: 0;
+}
+/* ISI KARTU */
+.isi-card {
+     padding: 4px 1opx 0;
+	 flex: 1;
+	 
+}
+.isi-card h3 {
+     color: #06452f;
+     font-size: 22px;
+     margin-bottom: 8px;
+}
+.isi-card p {
+     line-height: 1.6;
+     margin-bottom: 12px;
+	 text-align: justify;
+}
+
+/* Halaman Tentang Kami */
+.container{
+	max-width: 1000px;
+	margin: 40px auto;
+	padding: 0 20px;
+}
+.section-title{
+	font-size: 24px;
+	color: #8b3e00;
+	margin-bottom: 16px;
+	border-bottom: 2px solid darkorange;
+}
+.about p{
+	margin-top: 0;
+	margin-bottom: 14px;
+	line-height: 1.7;
+}
+/* Kartu Visi & Misi */
+.card{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 24px;
+	,argin: 30px 0;
+	
+}
+.card{
+	background-color: white;
+	border-radius: 12px;
+	padding: 22px;
+	box-shadow: 0 3px 12px rgba (0,0,0,0.08);
+	border-top: 4px solid darkorange;
+}
+.card h3{
+	margin-top: 0;
+	margin-bottom: 12px;
+	font-size: 20px;
+	color: #333;
+}
+.card p,
+.card ul{
+	margin-top: 0;
+	margin-bottom: 0;
+	line-height: 1.7;
+}
+.card ul{
+	padding-left: 20px;
+}
+.card li{
+	margin-bottom: 6px;
+}
+/*Bagian Tujuan */
+.tujuan{
+	margin-top: 30px;
+	background-color: #fff3e6;
+	padding: 22px;
+	border-radius: 12px;
+}
+.tujuan p{
+	margin: 0;
+	margin-bottom: 0;
+	line-height: 1.7;
+}
